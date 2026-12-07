@@ -340,6 +340,29 @@ figcaption b{color:var(--ink);font-weight:700}
 .count b{font-family:var(--serif);font-size:1.3em;color:var(--ink);margin-left:6px;font-weight:600}
 .note-box{background:rgba(26,36,29,.045);border-radius:2px;padding:clamp(12px,1.8vh,18px) clamp(14px,1.4vw,20px);font-size:clamp(13px,0.94vw,14.5px);line-height:1.75;color:var(--ink-2);margin-top:clamp(14px,2.2vh,22px)}
 
+/* ─────────── cf. 참고 데모 ─────────── */
+.cf{
+  margin-top:clamp(20px,3.2vh,32px);max-width:860px;
+  border:1px solid var(--line);border-left:3px solid var(--sage-2);
+  background:var(--beige-2);border-radius:2px;
+  padding:clamp(12px,1.8vh,18px) clamp(15px,1.6vw,22px);
+}
+.cf-head{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:2px}
+.cf-head .lb{font-size:clamp(10.5px,0.84vw,11.5px);letter-spacing:.14em;color:var(--sage);font-weight:700}
+.cf-head .dt{font-family:var(--serif);font-size:clamp(10.5px,0.84vw,11.5px);color:var(--muted);letter-spacing:.02em}
+.cf-list{list-style:none;display:grid}
+.cf-list li + li{border-top:1px solid var(--line-2)}
+.cf-list a{
+  display:flex;align-items:baseline;gap:10px;text-decoration:none;
+  padding:clamp(7px,1.1vh,10px) 0;
+  font-size:clamp(13px,0.95vw,14.8px);line-height:1.62;font-weight:500;color:var(--ink-2);
+  transition:color .15s;
+}
+.cf-list a:hover{color:var(--sage)}
+.cf-list a:hover .cf-tt{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:var(--sage-2)}
+.cf-tt{flex:1 1 auto}
+.cf-ext{flex:0 0 auto;font-size:.9em;color:var(--accent);opacity:.85}
+
 /* pager */
 .pager{
   display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
@@ -486,6 +509,24 @@ figcaption b{color:var(--ink);font-weight:700}
       <span class="qt">Task Focus</span>
       <span class="qd">퇴근 전 30초, 말로 남기는 주간업무</span>
     </button>
+  </div>
+
+  <div class="cf">
+    <div class="cf-head"><span class="lb">cf. 참고 데모</span><span class="dt">2026-12-06</span></div>
+    <ul class="cf-list">
+      <li>
+        <a href="https://www.notion.so/42e1d3786d3d819ebd69fa52b060444e" target="_blank" rel="noopener noreferrer">
+          <span class="cf-tt">[데모] 센터 노션(‘코디’) 시범 개편</span>
+          <span class="cf-ext" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.notion.so/42e1d3786d3d810f9484e55972db8d20" target="_blank" rel="noopener noreferrer">
+          <span class="cf-tt">[데모] 센터 홈페이지·깃허브(@ilsanpcrc2023-jpg) 구조 분석</span>
+          <span class="cf-ext" aria-hidden="true">↗</span>
+        </a>
+      </li>
+    </ul>
   </div>
 
   <div class="pager">
@@ -958,6 +999,24 @@ figcaption b{color:var(--ink);font-weight:700}
   <p class="end-close">각자 맡은 자리에서 이어집니다. 이번 주, 각자의 피클에게 <b>30초</b>.<br>그 한 문장이 센터의 기억으로 남습니다.</p>
 
   <p class="end-close" style="color:var(--muted);font-size:clamp(12.5px,0.95vw,14px);margin-top:clamp(24px,4vh,40px)">일차의료개발센터 주간회의 · 2026. 12. 08 — 고맙습니다.</p>
+
+  <div class="cf">
+    <div class="cf-head"><span class="lb">cf. 참고 데모</span><span class="dt">2026-12-06</span></div>
+    <ul class="cf-list">
+      <li>
+        <a href="https://www.notion.so/42e1d3786d3d819ebd69fa52b060444e" target="_blank" rel="noopener noreferrer">
+          <span class="cf-tt">[데모] 센터 노션(‘코디’) 시범 개편</span>
+          <span class="cf-ext" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.notion.so/42e1d3786d3d810f9484e55972db8d20" target="_blank" rel="noopener noreferrer">
+          <span class="cf-tt">[데모] 센터 홈페이지·깃허브(@ilsanpcrc2023-jpg) 구조 분석</span>
+          <span class="cf-ext" aria-hidden="true">↗</span>
+        </a>
+      </li>
+    </ul>
+  </div>
 
   <div class="pager">
     <button class="pbtn" data-go="s5"><span class="dir">←</span> <span><span class="big">Task Focus</span><span class="lbl">5번 탭</span></span></button>
