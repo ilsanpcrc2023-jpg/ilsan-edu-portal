@@ -1037,6 +1037,12 @@ figcaption b{color:var(--ink);font-weight:700}
     else if (e.key === 'ArrowLeft'){ e.preventDefault(); show(order[Math.max(0, i - 1)]); }
   });
 
+  /* 주소의 #해시로도 탭 이동 (공유 링크·뒤로가기 대응) */
+  window.addEventListener('hashchange', function(){
+    var k = (location.hash || '').replace('#','');
+    if (views[k] && k !== current) show(k, {instant:true});
+  });
+
   /* 첫 화면 hash */
   var h = (location.hash || '').replace('#','');
   show(views[h] ? h : 'open', {instant:true});
